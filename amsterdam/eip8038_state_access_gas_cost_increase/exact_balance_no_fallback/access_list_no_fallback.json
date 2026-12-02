@@ -1,0 +1,386 @@
+{
+    "tests/amsterdam/eip8038_state_access_gas_cost_increase/test_exact_balance_no_fallback.py::test_access_list_no_fallback[fork_Amsterdam-state_test-one_address]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0x8296bb7d840dd865d969a7d298853c79c1861784": {
+                "nonce": "0x00",
+                "balance": "0x02ed2e",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "gasPrice": "0x0a",
+            "gasLimit": [
+                "0x4aeb"
+            ],
+            "to": "0x95d1be958d22adf294428c13cc71d89ff320bfd3",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                [
+                    {
+                        "address": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                        "storageKeys": []
+                    }
+                ]
+            ],
+            "sender": "0x8296bb7d840dd865d969a7d298853c79c1861784",
+            "secretKey": "0xc6c5811b7464fc47868d2b6c772e816ebf6ada210917e4c3ed85aa7aef710582"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0x31087184195a21cbf4f80f5c389a9248491b2ae6ee362aec1b0eb13b3d1ae240",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x01f87801800a824aeb9495d1be958d22adf294428c13cc71d89ff320bfd38080d7d694c0f6dc9e5836f54caadbf59cc69346c508e1992bc080a099549f1a2cdc916093789b9fc1343422b470b57fc8cbd6a4e779fd1223958b92a02fb869e09c4f4a47b827b3cdb3f54fddadb9ee86dd620928378c5426d890acc9",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0x8296bb7d840dd865d969a7d298853c79c1861784": {
+                            "nonce": "0x00",
+                            "balance": "0x02ed2e",
+                            "code": "0x",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.INTRINSIC_GAS_TOO_LOW"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x5c409f9f1a30d5e3f073361e37033e2ea472991a2959194a097a3d7b47018306",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Reject an access-list transaction whose ``gas_limit`` is one gas\nbelow the Amsterdam intrinsic.\n\nEIP-8038 raises ``TX_ACCESS_LIST_ADDRESS`` and\n``TX_ACCESS_LIST_STORAGE_KEY``. A client reusing the\nold per-address/per-key constants would compute an intrinsic smaller\nby ``num_addresses * addr_delta + num_keys * key_delta``; with the\nsender funded to the wei, that fallback must not slip through.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip8038_state_access_gas_cost_increase/test_exact_balance_no_fallback.py#L64",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8038.md",
+            "reference-spec-version": "f83531466a3862853424a81d000727b3043ef2cc"
+        }
+    },
+    "tests/amsterdam/eip8038_state_access_gas_cost_increase/test_exact_balance_no_fallback.py::test_access_list_no_fallback[fork_Amsterdam-state_test-one_address_one_key]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0x7938f31d805dff63e3a1ab20659a189ba74d9768": {
+                "nonce": "0x00",
+                "balance": "0x038b4e",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "gasPrice": "0x0a",
+            "gasLimit": [
+                "0x5abb"
+            ],
+            "to": "0x95d1be958d22adf294428c13cc71d89ff320bfd3",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                [
+                    {
+                        "address": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                        "storageKeys": [
+                            "0x0000000000000000000000000000000000000000000000000000000000000000"
+                        ]
+                    }
+                ]
+            ],
+            "sender": "0x7938f31d805dff63e3a1ab20659a189ba74d9768",
+            "secretKey": "0x6b538635ce76555848c29bf7cdb01349fc0577c6dfcceea74ed7f4c2a493971f"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0x5322a887f1156b4410b39455edb28218d90f2cab82ad14ca600a457db2d37fb1",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x01f89a01800a825abb9495d1be958d22adf294428c13cc71d89ff320bfd38080f838f794c0f6dc9e5836f54caadbf59cc69346c508e1992be1a0000000000000000000000000000000000000000000000000000000000000000001a06381d133e64821a6ccabf3ea7ab66dac22ed9927bb9e52f18407f801eb166244a06538a49fafdac7ceba15c7f9c585de69e7c9bc7884c80becdec59dc6ff78f87e",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0x7938f31d805dff63e3a1ab20659a189ba74d9768": {
+                            "nonce": "0x00",
+                            "balance": "0x038b4e",
+                            "code": "0x",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.INTRINSIC_GAS_TOO_LOW"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xa1d4981d963b18fa1f1facdb26e68299df7d0bc5ee824c8a996acd044c2d8de0",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Reject an access-list transaction whose ``gas_limit`` is one gas\nbelow the Amsterdam intrinsic.\n\nEIP-8038 raises ``TX_ACCESS_LIST_ADDRESS`` and\n``TX_ACCESS_LIST_STORAGE_KEY``. A client reusing the\nold per-address/per-key constants would compute an intrinsic smaller\nby ``num_addresses * addr_delta + num_keys * key_delta``; with the\nsender funded to the wei, that fallback must not slip through.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip8038_state_access_gas_cost_increase/test_exact_balance_no_fallback.py#L64",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8038.md",
+            "reference-spec-version": "f83531466a3862853424a81d000727b3043ef2cc"
+        }
+    },
+    "tests/amsterdam/eip8038_state_access_gas_cost_increase/test_exact_balance_no_fallback.py::test_access_list_no_fallback[fork_Amsterdam-state_test-two_addresses]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0x8bb40d0004ceb61607fcf43121f1808c7054bd24": {
+                "nonce": "0x00",
+                "balance": "0x039076",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "gasPrice": "0x0a",
+            "gasLimit": [
+                "0x5b3f"
+            ],
+            "to": "0x621bccc1be164ceafcc132dd24bd847f2cd8992c",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                [
+                    {
+                        "address": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                        "storageKeys": []
+                    },
+                    {
+                        "address": "0x95d1be958d22adf294428c13cc71d89ff320bfd3",
+                        "storageKeys": []
+                    }
+                ]
+            ],
+            "sender": "0x8bb40d0004ceb61607fcf43121f1808c7054bd24",
+            "secretKey": "0xa1b706b60489a88db1df02a7b6eb303ee7cb56f4b56c25c2ad21de145d0701c9"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0xcb6214c59d0b7126f6928c71e3e998d8f70feaf07df6dafeec069e0488a8ac98",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x01f88f01800a825b3f94621bccc1be164ceafcc132dd24bd847f2cd8992c8080eed694c0f6dc9e5836f54caadbf59cc69346c508e1992bc0d69495d1be958d22adf294428c13cc71d89ff320bfd3c001a0343a7b83076a7e58e29c9b4d46c8fd29b05bc0a05ffa35e0029c350d84ceb986a07482f0ddc3442f10cccd1b184eee6e69f68b29d1d073e3fbe04a300a6fa018b2",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0x8bb40d0004ceb61607fcf43121f1808c7054bd24": {
+                            "nonce": "0x00",
+                            "balance": "0x039076",
+                            "code": "0x",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.INTRINSIC_GAS_TOO_LOW"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xd66431ef5914fc401f8beb8dae58c228285876a1e075119e98934f1722ae9a7e",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Reject an access-list transaction whose ``gas_limit`` is one gas\nbelow the Amsterdam intrinsic.\n\nEIP-8038 raises ``TX_ACCESS_LIST_ADDRESS`` and\n``TX_ACCESS_LIST_STORAGE_KEY``. A client reusing the\nold per-address/per-key constants would compute an intrinsic smaller\nby ``num_addresses * addr_delta + num_keys * key_delta``; with the\nsender funded to the wei, that fallback must not slip through.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip8038_state_access_gas_cost_increase/test_exact_balance_no_fallback.py#L64",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8038.md",
+            "reference-spec-version": "f83531466a3862853424a81d000727b3043ef2cc"
+        }
+    }
+}

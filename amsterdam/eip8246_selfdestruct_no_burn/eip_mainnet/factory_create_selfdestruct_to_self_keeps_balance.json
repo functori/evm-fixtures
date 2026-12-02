@@ -1,0 +1,174 @@
+{
+    "tests/amsterdam/eip8246_selfdestruct_no_burn/test_eip_mainnet.py::test_factory_create_selfdestruct_to_self_keeps_balance[fork_Amsterdam-state_test]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x2788d947252fa7ed4cc19d147255c6136dfda9e3": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x6000517dffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff167f30ff000000000000000000000000000000000000000000000000000000000000176000526002600034f06000556000543160015500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "gasPrice": "0x0a",
+            "gasLimit": [
+                "0x07270e00"
+            ],
+            "to": "0x2788d947252fa7ed4cc19d147255c6136dfda9e3",
+            "value": [
+                "0x01"
+            ],
+            "data": [
+                "0x"
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0xe8c35ec54aea09db3bede0ff2f1fb8ef41ab0950c2c5c9722663270dbe88e8fd",
+                    "logs": "0xe695bd71f7fd4433448fe756d7f21e5a39accf3bd681933769eee926363cf3ba",
+                    "receipt": {
+                        "transactionHash": "0x64186f4426610fbcb26b38670afa0f33fac57ca421fe6e6a95a6907163c6da42",
+                        "type": "0x00",
+                        "cumulativeGasUsed": "0x06be20",
+                        "bloom": "0x00000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000020002000000000000000000000000122000000000010000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100002000000000008000000000000000000000000000000000000000000400000000000000000000000000000000000000000800000000000000000000000",
+                        "logs": [
+                            {
+                                "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                                "topics": [
+                                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                                    "0x000000000000000000000000f6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+                                    "0x0000000000000000000000002788d947252fa7ed4cc19d147255c6136dfda9e3"
+                                ],
+                                "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+                            },
+                            {
+                                "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                                "topics": [
+                                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                                    "0x0000000000000000000000002788d947252fa7ed4cc19d147255c6136dfda9e3",
+                                    "0x000000000000000000000000b45fb51fa8233981a549f69202ffb478350b4294"
+                                ],
+                                "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+                            }
+                        ],
+                        "status": true,
+                        "rlp": "0xf90245018306be20b9010000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000020002000000000000000000000000122000000000010000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100002000000000008000000000000000000000000000000000000000000400000000000000000000000000000000000000000800000000000000000000000f9013af89b94fffffffffffffffffffffffffffffffffffffffef863a0ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3efa0000000000000000000000000f6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ffa00000000000000000000000002788d947252fa7ed4cc19d147255c6136dfda9e3a00000000000000000000000000000000000000000000000000000000000000001f89b94fffffffffffffffffffffffffffffffffffffffef863a0ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3efa00000000000000000000000002788d947252fa7ed4cc19d147255c6136dfda9e3a0000000000000000000000000b45fb51fa8233981a549f69202ffb478350b4294a00000000000000000000000000000000000000000000000000000000000000001"
+                    },
+                    "txbytes": "0xf861800a8407270e00942788d947252fa7ed4cc19d147255c6136dfda9e3018026a0891451df80c81138b5f48b59050d0cff895da1e5a2a78fa1df8602287225a43aa04f18c2d6ef3eef2042fa95d3aff2aaae088281330db29fea5ac268ae7dfcd52d",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce7bc92bf",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x2788d947252fa7ed4cc19d147255c6136dfda9e3": {
+                            "nonce": "0x02",
+                            "balance": "0x00",
+                            "code": "0x6000517dffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff167f30ff000000000000000000000000000000000000000000000000000000000000176000526002600034f06000556000543160015500",
+                            "storage": {
+                                "0x00": "0xb45fb51fa8233981a549f69202ffb478350b4294",
+                                "0x01": "0x01"
+                            }
+                        },
+                        "0xb45fb51fa8233981a549f69202ffb478350b4294": {
+                            "nonce": "0x00",
+                            "balance": "0x01",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba": {
+                            "nonce": "0x00",
+                            "balance": "0x143a60",
+                            "code": "0x",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x7cd93e47aa6835a4b18cbc62649b8b11289ca5ed88fac4ddb957f8cd78bbc5b7",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "A factory CREATEs a contract whose initcode self-destructs to itself.\nThe factory then reads the new account's balance and finds the\nendowment still there.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip8246_selfdestruct_no_burn/test_eip_mainnet.py#L53",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8246.md",
+            "reference-spec-version": "8be64cf6a01350938b93332cf0062ab7a3166f23"
+        }
+    }
+}

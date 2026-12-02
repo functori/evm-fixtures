@@ -1,0 +1,181 @@
+{
+    "tests/amsterdam/eip8037_state_creation_gas_cost_increase/test_state_gas_reservoir.py::test_subcall_revert_does_not_leak_grandchild_storage_clear_credit[fork_Amsterdam-state_test]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0x5104e8dfb400fa45528f1939767450df6969319e": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x60006000556000600155600060025560006003556000600455",
+                "storage": {}
+            },
+            "0x6f54c4d99a08c1c7e6b8d65b4fd338996e587586": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x6000600060006000735104e8dfb400fa45528f1939767450df6969319e5af45060006000fd",
+                "storage": {}
+            },
+            "0xb980ec1278699297a811e6a7f34d27d7cb686cda": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005560016001556001600255600160035560016004556000600060006000736f54c4d99a08c1c7e6b8d65b4fd338996e5875865af4506001600a556001600b556001600c556001600d556001600e55",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "gasPrice": "0x0a",
+            "gasLimit": [
+                "0x010ef100"
+            ],
+            "to": "0xb980ec1278699297a811e6a7f34d27d7cb686cda",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0xbffcc0a4c77a22ef531755174bc81be825ddd831213a439b464f9704d1c8a8a8",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "receipt": {
+                        "transactionHash": "0x36823cc48daa35c8359dca81f5a7f828af7b975679ee95c354448431b9871888",
+                        "type": "0x00",
+                        "cumulativeGasUsed": "0x111e2a",
+                        "bloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                        "logs": [],
+                        "status": true,
+                        "rlp": "0xf901090183111e2ab9010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0"
+                    },
+                    "txbytes": "0xf861800a84010ef10094b980ec1278699297a811e6a7f34d27d7cb686cda808025a0a889244c5e1b9b71ff6ee194feb85862ce77b0900ff14a9600467174d7f872daa0057c608ef01c0f60397b80ef1cd9a7f910a33dc6392c5ec1571929105bf100e4",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0x5104e8dfb400fa45528f1939767450df6969319e": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x60006000556000600155600060025560006003556000600455",
+                            "storage": {}
+                        },
+                        "0x6f54c4d99a08c1c7e6b8d65b4fd338996e587586": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x6000600060006000735104e8dfb400fa45528f1939767450df6969319e5af45060006000fd",
+                            "storage": {}
+                        },
+                        "0xb980ec1278699297a811e6a7f34d27d7cb686cda": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005560016001556001600255600160035560016004556000600060006000736f54c4d99a08c1c7e6b8d65b4fd338996e5875865af4506001600a556001600b556001600c556001600d556001600e55",
+                            "storage": {
+                                "0x00": "0x01",
+                                "0x01": "0x01",
+                                "0x02": "0x01",
+                                "0x03": "0x01",
+                                "0x04": "0x01",
+                                "0x0a": "0x01",
+                                "0x0b": "0x01",
+                                "0x0c": "0x01",
+                                "0x0d": "0x01",
+                                "0x0e": "0x01"
+                            }
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce754d25c",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba": {
+                            "nonce": "0x00",
+                            "balance": "0x335a7e",
+                            "code": "0x",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x5150a5c60c7afb4469644d9843cbb80f79b1fe416c166a7b141ea331c8771521",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Verify a grandchild's storage-clear reservoir credit cannot leak\npast a reverting parent into the top frame's reservoir.\n\nThree-frame DELEGATECALL chain so all SSTOREs target the top\ncontract's storage:\n\n  - top: SSTOREs slots[0..4]=1, DELEGATECALLs `mid`, then\n    SSTOREs slots[10..14]=1.\n  - mid: DELEGATECALLs `inner`, then REVERTs.\n  - inner: SSTOREs slots[0..4]=0, clearing what top set.\n\nInner's frame-end sees byte_delta=-160 against its own snapshot\n(slots non-zero at frame entry, zero at tx start, zero at exit)\nand credits its reservoir by 5 * sstore_state_gas. On mid's\nrevert that storage clear is rolled back, but the credit lives\non inside mid's reservoir from the prior\n`incorporate_child_on_success`. The credit must not propagate\nout of mid via `incorporate_child_on_error`, because the\nunderlying state transition no longer exists.\n\nThe reservoir is sized to the legitimate state cost\n(10 * sstore_state_gas: 5 setup writes + 5 phantom writes). Top\ndrains the reservoir at frame-end and the receipt charges the\nfull legitimate cost. If the credit leaks, an extra\n5 * sstore_state_gas remains in `state_gas_reservoir` at tx end\nand the receipt formula `tx.gas - gas_left -\nstate_gas_reservoir` would charge the sender 5 * sstore_state_gas\nless.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip8037_state_creation_gas_cost_increase/test_state_gas_reservoir.py#L1818",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8037.md",
+            "reference-spec-version": "19bdfb4f97064dfbeb3d41d31efac211265b49a6"
+        }
+    }
+}

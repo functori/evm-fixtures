@@ -14,6 +14,9 @@ Each directory contains the state tests of the `tests/<fork>/` directory of the 
 | `cancun/` | Cancun | [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec-tests) | commit `20770a69` |
 | `prague/` | Prague | [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec-tests) | commit `0044e83c` |
 | `osaka/` | Osaka | [ethereum/execution-specs](https://github.com/ethereum/execution-specs) | tag `tests@v21.0.1` |
+| `amsterdam/` | Amsterdam | [ethereum/execution-specs](https://github.com/ethereum/execution-specs) | tag `tests@v21.0.3` (commit `391d8a0`) |
+
+The Amsterdam fixtures are filled with `--fork=Amsterdam`; their `env` contains the `slotNumber` field (EIP-7843).
 
 ## Generate the fixtures
 
