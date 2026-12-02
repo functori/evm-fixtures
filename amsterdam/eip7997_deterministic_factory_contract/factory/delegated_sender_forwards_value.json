@@ -1,0 +1,200 @@
+{
+    "tests/amsterdam/eip7997_deterministic_factory_contract/test_factory.py::test_delegated_sender_forwards_value[fork_Amsterdam-state_test]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0x2f4979803145ca3896c87567afc5629eb9ba8c86": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x366000600037601461010c36600034734e59b44847b379578588920ca78fbf26c0b4956c5af1600055610100516001553d600255",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x07270e00"
+            ],
+            "to": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+            "value": [
+                "0x01"
+            ],
+            "data": [
+                "0x0000000000000000000000000000000000000000000000000000000000007702610005600081600b8239f360016000f3"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x2f4979803145ca3896c87567afc5629eb9ba8c86",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0x84aa582249f927d9066c4559c5b6f1b6549c2d051fac96652533223fa8bccfbc",
+                    "s": "0x32dc69140c36b05f00eb19444ac387b71818b2a0ffd8bf1239375da093270f97",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                }
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0x597fde840ef00c109779711f0738351d1869a9548a56b232e37d24f356c1bdf8",
+                    "logs": "0x58e8d60326e00620dc0ab7a065571e0fad22a8444f219fd699d142d7a3e79544",
+                    "receipt": {
+                        "transactionHash": "0x32164d2606503042e41031a1be4737930ec4a5a66296758f22ad8b4b9955f7bf",
+                        "type": "0x04",
+                        "cumulativeGasUsed": "0x0c274c",
+                        "bloom": "0x00000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000008000000000000000000000000000000000000000000000000000000002000000800000000000000000120000000000010100000000100000000000000000000000000000000000000001000000000080000000000000000000001000000000000000000000000000000000000000000000000800000000002000000000008000000000000000000000000000000000000000000400000000000000000000000000000000080000000000000000000000000000000",
+                        "logs": [
+                            {
+                                "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                                "topics": [
+                                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                                    "0x000000000000000000000000f6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+                                    "0x000000000000000000000000c0f6dc9e5836f54caadbf59cc69346c508e1992b"
+                                ],
+                                "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+                            },
+                            {
+                                "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                                "topics": [
+                                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                                    "0x000000000000000000000000c0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                                    "0x0000000000000000000000004e59b44847b379578588920ca78fbf26c0b4956c"
+                                ],
+                                "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+                            },
+                            {
+                                "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                                "topics": [
+                                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                                    "0x0000000000000000000000004e59b44847b379578588920ca78fbf26c0b4956c",
+                                    "0x00000000000000000000000052b2d84230829a8988e853174f83628f1099b1c6"
+                                ],
+                                "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+                            }
+                        ],
+                        "status": true,
+                        "rlp": "0x04f902e201830c274cb9010000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000008000000000000000000000000000000000000000000000000000000002000000800000000000000000120000000000010100000000100000000000000000000000000000000000000001000000000080000000000000000000001000000000000000000000000000000000000000000000000800000000002000000000008000000000000000000000000000000000000000000400000000000000000000000000000000080000000000000000000000000000000f901d7f89b94fffffffffffffffffffffffffffffffffffffffef863a0ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3efa0000000000000000000000000f6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ffa0000000000000000000000000c0f6dc9e5836f54caadbf59cc69346c508e1992ba00000000000000000000000000000000000000000000000000000000000000001f89b94fffffffffffffffffffffffffffffffffffffffef863a0ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3efa0000000000000000000000000c0f6dc9e5836f54caadbf59cc69346c508e1992ba00000000000000000000000004e59b44847b379578588920ca78fbf26c0b4956ca00000000000000000000000000000000000000000000000000000000000000001f89b94fffffffffffffffffffffffffffffffffffffffef863a0ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3efa00000000000000000000000004e59b44847b379578588920ca78fbf26c0b4956ca000000000000000000000000052b2d84230829a8988e853174f83628f1099b1c6a00000000000000000000000000000000000000000000000000000000000000001"
+                    },
+                    "txbytes": "0x04f8f2018080078407270e0094c0f6dc9e5836f54caadbf59cc69346c508e1992b01b00000000000000000000000000000000000000000000000000000000000007702610005600081600b8239f360016000f3c0f85cf85a80942f4979803145ca3896c87567afc5629eb9ba8c868080a084aa582249f927d9066c4559c5b6f1b6549c2d051fac96652533223fa8bccfbca032dc69140c36b05f00eb19444ac387b71818b2a0ffd8bf1239375da093270f9701a0298b2b19ab646aae03cc479a0b7afe69728d02f4241e12b0ed376ce17cdcdccea0586e95a65bcb79ed13949b67f23074e3ee3aaefbe73393e0af65148747d351ff",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x02",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0x2f4979803145ca3896c87567afc5629eb9ba8c86": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x366000600037601461010c36600034734e59b44847b379578588920ca78fbf26c0b4956c5af1600055610100516001553d600255",
+                            "storage": {}
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce7aaeceb",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0xef01002f4979803145ca3896c87567afc5629eb9ba8c86",
+                            "storage": {
+                                "0x00": "0x01",
+                                "0x01": "0x52b2d84230829a8988e853174f83628f1099b1c6",
+                                "0x02": "0x14"
+                            }
+                        },
+                        "0x52b2d84230829a8988e853174f83628f1099b1c6": {
+                            "nonce": "0x01",
+                            "balance": "0x01",
+                            "code": "0x60016000f3",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x92e42573aa829be03b671aec08d7f2e3853eb431bbb7bab9be52e77804445b39",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Forward a delegated EOA's call value through the canonical factory.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip7997_deterministic_factory_contract/test_factory.py#L1383",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7997.md",
+            "reference-spec-version": "192193facea01dfb8b87ad59d67e8385bf9304b1"
+        }
+    }
+}

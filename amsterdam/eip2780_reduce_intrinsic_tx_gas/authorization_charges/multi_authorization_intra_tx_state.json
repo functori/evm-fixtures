@@ -1,0 +1,802 @@
+{
+    "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_authorization_charges.py::test_multi_authorization_intra_tx_state[fork_Amsterdam-state_test-scenario_clear_then_set]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0xc4028cd457e62aaa998b95f7edf9655797c54309": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x9ec820c45267751cb853a60bdf4cfb712d703fe0": {
+                "nonce": "0x01",
+                "balance": "0x01",
+                "code": "0xef0100c4028cd457e62aaa998b95f7edf9655797c54309",
+                "storage": {}
+            },
+            "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x9ad0"
+            ],
+            "to": "0x37f536464af59c8d7358cae965f92cbeadd58dcb",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x0000000000000000000000000000000000000000",
+                    "nonce": "0x01",
+                    "v": "0x01",
+                    "r": "0xb79d4a1372822fb0cb7e54df15b6a5b4cd137386835fdd798a0eb60b908304a9",
+                    "s": "0x2961d652143d119831c86ef8c353b4d39e5626f61e54be2234e5b38b4ee3f325",
+                    "signer": "0x9ec820c45267751cb853a60bdf4cfb712d703fe0",
+                    "yParity": "0x01"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632",
+                    "nonce": "0x02",
+                    "v": "0x00",
+                    "r": "0x1de9e5e2a6c5f2b314cde4ca33f25ffb568c37a7cf65c5efc84b9544c30a640b",
+                    "s": "0x03b77b0b8418af8e5054f51fd5f9ca1c1b0a16b669b658bc88a2c11fc2746fc1",
+                    "signer": "0x9ec820c45267751cb853a60bdf4cfb712d703fe0",
+                    "yParity": "0x00"
+                }
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0x3629dacebf69142180052247b431168252792090a9e35847bd2e5fbcb232c03e",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "receipt": {
+                        "transactionHash": "0x4c439a6541c041a1ec9334ac4dbdb28035f931c613b2d975dd0d1a82e4ce0ef1",
+                        "type": "0x04",
+                        "cumulativeGasUsed": "0x9ad0",
+                        "bloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                        "logs": [],
+                        "status": true,
+                        "rlp": "0x04f9010801829ad0b9010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0"
+                    },
+                    "txbytes": "0x04f9011c01808007829ad09437f536464af59c8d7358cae965f92cbeadd58dcb8080c0f8b8f85a809400000000000000000000000000000000000000000101a0b79d4a1372822fb0cb7e54df15b6a5b4cd137386835fdd798a0eb60b908304a9a02961d652143d119831c86ef8c353b4d39e5626f61e54be2234e5b38b4ee3f325f85a809431fdc4a4dc0c18a09defe3ae682398ce9d2f96320280a01de9e5e2a6c5f2b314cde4ca33f25ffb568c37a7cf65c5efc84b9544c30a640ba003b77b0b8418af8e5054f51fd5f9ca1c1b0a16b669b658bc88a2c11fc2746fc180a08ca16b5ac395821309cd818c43ed750f5a74256293150467266591e635f509d8a070412cc3aa2939fffcdd1947136fc02d667ae204de043333084e65e9d470466b",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce7fbc450",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xc4028cd457e62aaa998b95f7edf9655797c54309": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x9ec820c45267751cb853a60bdf4cfb712d703fe0": {
+                            "nonce": "0x03",
+                            "balance": "0x01",
+                            "code": "0xef010031fdc4a4dc0c18a09defe3ae682398ce9d2f9632",
+                            "storage": {}
+                        },
+                        "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x8625459cf61b11676e9f8cb4578ff97f05c4c536461977f5728a0151f36af15f",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Two authorizations in one transaction, charged against the state\neach leaves for the next.\n\n``set_delegation`` applies authorizations in list order and reads\nlive state, so a second authorization on the same authority sees the\ncode the first installed:\n\n- ``set_then_modify``: the first sets a fresh delegation on an empty\n  EOA (paying ``AUTH_BASE``); the second re-points it. The authority\n  now has code, so the second pays no ``AUTH_BASE``.\n- ``create_then_modify``: the first creates the authority and\n  delegates it (``NEW_ACCOUNT`` + ``ACCOUNT_WRITE`` + ``AUTH_BASE``);\n  the second re-points it and pays no further state charge.\n- ``clear_then_set``: the first clears an existing delegation and\n  the second re-delegates. The authority was already delegated\n  before the transaction, so the indicator slot was already paid\n  for: neither authorization writes a net-new indicator and no\n  ``AUTH_BASE`` is charged.\n- ``different_accounts``: the two authorizations touch distinct\n  authorities and are charged independently.\n\nConsecutive authorizations on one authority use consecutive nonces\n(the first bumps the nonce), and the post-state confirms both were\napplied rather than the second being silently skipped.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_authorization_charges.py#L93",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2780.md",
+            "reference-spec-version": "7243c92ba812437c64bae9fc6524ee269b29daa9"
+        }
+    },
+    "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_authorization_charges.py::test_multi_authorization_intra_tx_state[fork_Amsterdam-state_test-scenario_create_then_modify]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0xc4028cd457e62aaa998b95f7edf9655797c54309": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x03f176"
+            ],
+            "to": "0x37f536464af59c8d7358cae965f92cbeadd58dcb",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0xc4028cd457e62aaa998b95f7edf9655797c54309",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0x730ee2f826dff4cd9f38a620ec42ed2d1cb7c446248300a43b983c7141814a4e",
+                    "s": "0x2a4bc410005ae1c1f9f9dddca9d24f9fa766c9f2f6e268340ce71918a1d86e92",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x01"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632",
+                    "nonce": "0x01",
+                    "v": "0x01",
+                    "r": "0x9d78e1cd2c68f2bc54be85081afa3feae2a44e65d215873ab3391eec37aa49f6",
+                    "s": "0x0f3b9348e3e4879319b5f4b65242fa4191b5245a250ae7ef304e17bffd04e0e6",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0x15d2660a2b2f7b368c7a072a5b00be48627c55cca836f647a499e1d099298ddc",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "receipt": {
+                        "transactionHash": "0xad87e9de9cea76b3ebe2ebd31c490a9ddee8ed77f051cc8749da3ee75a561141",
+                        "type": "0x04",
+                        "cumulativeGasUsed": "0x03f176",
+                        "bloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                        "logs": [],
+                        "status": true,
+                        "rlp": "0x04f90109018303f176b9010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0"
+                    },
+                    "txbytes": "0x04f9011d018080078303f1769437f536464af59c8d7358cae965f92cbeadd58dcb8080c0f8b8f85a8094c4028cd457e62aaa998b95f7edf9655797c543098001a0730ee2f826dff4cd9f38a620ec42ed2d1cb7c446248300a43b983c7141814a4ea02a4bc410005ae1c1f9f9dddca9d24f9fa766c9f2f6e268340ce71918a1d86e92f85a809431fdc4a4dc0c18a09defe3ae682398ce9d2f96320101a09d78e1cd2c68f2bc54be85081afa3feae2a44e65d215873ab3391eec37aa49f6a00f3b9348e3e4879319b5f4b65242fa4191b5245a250ae7ef304e17bffd04e0e680a0f623755bfb4ad8b6e4f046a7bcc17b06baa341e246a816883633ef1046007e09a036959732ce5e1cda71f7705e3661fded252235909e7102dffb402ff09094a813",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce7e465c6",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xc4028cd457e62aaa998b95f7edf9655797c54309": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b": {
+                            "nonce": "0x02",
+                            "balance": "0x00",
+                            "code": "0xef010031fdc4a4dc0c18a09defe3ae682398ce9d2f9632",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x2449b74850c4fb90c0a7a18e84efc13c1c1a8d9a8c72bf70e3bed860bee8335c",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Two authorizations in one transaction, charged against the state\neach leaves for the next.\n\n``set_delegation`` applies authorizations in list order and reads\nlive state, so a second authorization on the same authority sees the\ncode the first installed:\n\n- ``set_then_modify``: the first sets a fresh delegation on an empty\n  EOA (paying ``AUTH_BASE``); the second re-points it. The authority\n  now has code, so the second pays no ``AUTH_BASE``.\n- ``create_then_modify``: the first creates the authority and\n  delegates it (``NEW_ACCOUNT`` + ``ACCOUNT_WRITE`` + ``AUTH_BASE``);\n  the second re-points it and pays no further state charge.\n- ``clear_then_set``: the first clears an existing delegation and\n  the second re-delegates. The authority was already delegated\n  before the transaction, so the indicator slot was already paid\n  for: neither authorization writes a net-new indicator and no\n  ``AUTH_BASE`` is charged.\n- ``different_accounts``: the two authorizations touch distinct\n  authorities and are charged independently.\n\nConsecutive authorizations on one authority use consecutive nonces\n(the first bumps the nonce), and the post-state confirms both were\napplied rather than the second being silently skipped.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_authorization_charges.py#L93",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2780.md",
+            "reference-spec-version": "7243c92ba812437c64bae9fc6524ee269b29daa9"
+        }
+    },
+    "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_authorization_charges.py::test_multi_authorization_intra_tx_state[fork_Amsterdam-state_test-scenario_different_accounts]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0xc4028cd457e62aaa998b95f7edf9655797c54309": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0xf36afef4dcb45e52f80cb039335952f77cec8960": {
+                "nonce": "0x00",
+                "balance": "0x01",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x049e14"
+            ],
+            "to": "0x37f536464af59c8d7358cae965f92cbeadd58dcb",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0xc4028cd457e62aaa998b95f7edf9655797c54309",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0x730ee2f826dff4cd9f38a620ec42ed2d1cb7c446248300a43b983c7141814a4e",
+                    "s": "0x2a4bc410005ae1c1f9f9dddca9d24f9fa766c9f2f6e268340ce71918a1d86e92",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x01"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0xd93d396ef41639122e5a40d30d7fe6f643e4e2adb9db538e4d062486af30adc3",
+                    "s": "0x2c245196d059f5c9d9f7e9fb3495c59bffe065c4f6bb7b623b79625636be1242",
+                    "signer": "0xf36afef4dcb45e52f80cb039335952f77cec8960",
+                    "yParity": "0x00"
+                }
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0xb3d6c8ab35acea661c79960747e88c9b30d9495becedc84de61ea4eef48238cc",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "receipt": {
+                        "transactionHash": "0xc53db5afef4a9456ff5bcbbb38afd53ab283de94b2af5e3ac76091f09bf669da",
+                        "type": "0x04",
+                        "cumulativeGasUsed": "0x049e14",
+                        "bloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                        "logs": [],
+                        "status": true,
+                        "rlp": "0x04f901090183049e14b9010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0"
+                    },
+                    "txbytes": "0x04f9011d0180800783049e149437f536464af59c8d7358cae965f92cbeadd58dcb8080c0f8b8f85a8094c4028cd457e62aaa998b95f7edf9655797c543098001a0730ee2f826dff4cd9f38a620ec42ed2d1cb7c446248300a43b983c7141814a4ea02a4bc410005ae1c1f9f9dddca9d24f9fa766c9f2f6e268340ce71918a1d86e92f85a809431fdc4a4dc0c18a09defe3ae682398ce9d2f96328080a0d93d396ef41639122e5a40d30d7fe6f643e4e2adb9db538e4d062486af30adc3a02c245196d059f5c9d9f7e9fb3495c59bffe065c4f6bb7b623b79625636be124280a0d00b3c8c0d8eb1a3e9c404f0e6f6d2421cab99baadb06a8b7720c8a432141416a010f81287aed3cb190fe091d7b72e094bbdb4d5805070568ffee3fa97094786fa",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce7dfad74",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xc4028cd457e62aaa998b95f7edf9655797c54309": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xf36afef4dcb45e52f80cb039335952f77cec8960": {
+                            "nonce": "0x01",
+                            "balance": "0x01",
+                            "code": "0xef010031fdc4a4dc0c18a09defe3ae682398ce9d2f9632",
+                            "storage": {}
+                        },
+                        "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0xef0100c4028cd457e62aaa998b95f7edf9655797c54309",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xd3105b395e5e1e6c97720a7983f915e58e4547533a6cbef9e85e84daf5dd8705",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Two authorizations in one transaction, charged against the state\neach leaves for the next.\n\n``set_delegation`` applies authorizations in list order and reads\nlive state, so a second authorization on the same authority sees the\ncode the first installed:\n\n- ``set_then_modify``: the first sets a fresh delegation on an empty\n  EOA (paying ``AUTH_BASE``); the second re-points it. The authority\n  now has code, so the second pays no ``AUTH_BASE``.\n- ``create_then_modify``: the first creates the authority and\n  delegates it (``NEW_ACCOUNT`` + ``ACCOUNT_WRITE`` + ``AUTH_BASE``);\n  the second re-points it and pays no further state charge.\n- ``clear_then_set``: the first clears an existing delegation and\n  the second re-delegates. The authority was already delegated\n  before the transaction, so the indicator slot was already paid\n  for: neither authorization writes a net-new indicator and no\n  ``AUTH_BASE`` is charged.\n- ``different_accounts``: the two authorizations touch distinct\n  authorities and are charged independently.\n\nConsecutive authorizations on one authority use consecutive nonces\n(the first bumps the nonce), and the post-state confirms both were\napplied rather than the second being silently skipped.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_authorization_charges.py#L93",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2780.md",
+            "reference-spec-version": "7243c92ba812437c64bae9fc6524ee269b29daa9"
+        }
+    },
+    "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_authorization_charges.py::test_multi_authorization_intra_tx_state[fork_Amsterdam-state_test-scenario_set_then_modify]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0xc4028cd457e62aaa998b95f7edf9655797c54309": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0xf36afef4dcb45e52f80cb039335952f77cec8960": {
+                "nonce": "0x00",
+                "balance": "0x01",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x012446"
+            ],
+            "to": "0x37f536464af59c8d7358cae965f92cbeadd58dcb",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0xc4028cd457e62aaa998b95f7edf9655797c54309",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0x1ff854ba645f28f71cc6282e0849e586336db92a90eb4c5d34fb6fc41c8f97ac",
+                    "s": "0x6f5deca1a3d5f685caa5d596b6ee04e2e79df66ec26a3054ddf008225cb2e6ca",
+                    "signer": "0xf36afef4dcb45e52f80cb039335952f77cec8960",
+                    "yParity": "0x01"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632",
+                    "nonce": "0x01",
+                    "v": "0x01",
+                    "r": "0xb245e22ddbaa7a01ffc89430a9a37eb123b77cdddad223358809e5dd29e1551f",
+                    "s": "0x7e1b6395b5ce7ff14f8d64948aa53a436c879b98417c11a14fb74ff0b8f3a43c",
+                    "signer": "0xf36afef4dcb45e52f80cb039335952f77cec8960",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0x3d6fbb7cfa682e415171792f4b7ed7bea3863b886d400fac9c132ffbaab4bbc0",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "receipt": {
+                        "transactionHash": "0x913a8e80a8cd4976aedee27a4ca331117344055215b182cea4228e00894687b9",
+                        "type": "0x04",
+                        "cumulativeGasUsed": "0x012446",
+                        "bloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                        "logs": [],
+                        "status": true,
+                        "rlp": "0x04f901090183012446b9010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0"
+                    },
+                    "txbytes": "0x04f9011d01808007830124469437f536464af59c8d7358cae965f92cbeadd58dcb8080c0f8b8f85a8094c4028cd457e62aaa998b95f7edf9655797c543098001a01ff854ba645f28f71cc6282e0849e586336db92a90eb4c5d34fb6fc41c8f97aca06f5deca1a3d5f685caa5d596b6ee04e2e79df66ec26a3054ddf008225cb2e6caf85a809431fdc4a4dc0c18a09defe3ae682398ce9d2f96320101a0b245e22ddbaa7a01ffc89430a9a37eb123b77cdddad223358809e5dd29e1551fa07e1b6395b5ce7ff14f8d64948aa53a436c879b98417c11a14fb74ff0b8f3a43c01a010b653e450727243037d1b3af501144610a0e44e1b6a5fc31c09ba700561e89da052ed3633b2363cce45ecf97475609acd159a7d266afc0e19221b6ec3e4493f5a",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce7f80216",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xc4028cd457e62aaa998b95f7edf9655797c54309": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xf36afef4dcb45e52f80cb039335952f77cec8960": {
+                            "nonce": "0x02",
+                            "balance": "0x01",
+                            "code": "0xef010031fdc4a4dc0c18a09defe3ae682398ce9d2f9632",
+                            "storage": {}
+                        },
+                        "0x31fdc4a4dc0c18a09defe3ae682398ce9d2f9632": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xf40a0e41a142064c1fdd74807e5632a836b92ee6b14adb9afece8365204a13e4",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Two authorizations in one transaction, charged against the state\neach leaves for the next.\n\n``set_delegation`` applies authorizations in list order and reads\nlive state, so a second authorization on the same authority sees the\ncode the first installed:\n\n- ``set_then_modify``: the first sets a fresh delegation on an empty\n  EOA (paying ``AUTH_BASE``); the second re-points it. The authority\n  now has code, so the second pays no ``AUTH_BASE``.\n- ``create_then_modify``: the first creates the authority and\n  delegates it (``NEW_ACCOUNT`` + ``ACCOUNT_WRITE`` + ``AUTH_BASE``);\n  the second re-points it and pays no further state charge.\n- ``clear_then_set``: the first clears an existing delegation and\n  the second re-delegates. The authority was already delegated\n  before the transaction, so the indicator slot was already paid\n  for: neither authorization writes a net-new indicator and no\n  ``AUTH_BASE`` is charged.\n- ``different_accounts``: the two authorizations touch distinct\n  authorities and are charged independently.\n\nConsecutive authorizations on one authority use consecutive nonces\n(the first bumps the nonce), and the post-state confirms both were\napplied rather than the second being silently skipped.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_authorization_charges.py#L93",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2780.md",
+            "reference-spec-version": "7243c92ba812437c64bae9fc6524ee269b29daa9"
+        }
+    }
+}

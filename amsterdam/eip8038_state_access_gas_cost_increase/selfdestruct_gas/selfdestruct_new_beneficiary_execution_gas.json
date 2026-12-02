@@ -1,0 +1,358 @@
+{
+    "tests/amsterdam/eip8038_state_access_gas_cost_increase/test_selfdestruct_gas.py::test_selfdestruct_new_beneficiary_execution_gas[fork_Amsterdam-state_test-cold]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0x895e76ae02c191381f7185dadef7dc9e0eae06b5": {
+                "nonce": "0x01",
+                "balance": "0x01",
+                "code": "0x61deadff",
+                "storage": {}
+            },
+            "0x2960f88d463b8ab9b89d67f9b56ece687254569b": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x6000600060006000600073895e76ae02c191381f7185dadef7dc9e0eae06b55af1600055",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "gasPrice": "0x0a",
+            "gasLimit": [
+                "0x0102cd30"
+            ],
+            "to": "0x2960f88d463b8ab9b89d67f9b56ece687254569b",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0x44b6bc98438a950b3da8fd7d301e5ce42116724a29fdc3a4e28759599f7c3c40",
+                    "logs": "0x9cb4de39ae6eba44ffd194948d2877186a06bdfc9eb7f00b940c10e844ae5a18",
+                    "receipt": {
+                        "transactionHash": "0xe6d52bb4425cb4b6291c56c498d88373b50e46af37c41961bd7187b78c6d6b60",
+                        "type": "0x00",
+                        "cumulativeGasUsed": "0x0503c6",
+                        "bloom": "0x00000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000010000000000000000000000000000004000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000000000000402000000000008000000000000000000000000000000000000000000400000000000000000000000000000080000000000000000000000000800000000",
+                        "logs": [
+                            {
+                                "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                                "topics": [
+                                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                                    "0x000000000000000000000000895e76ae02c191381f7185dadef7dc9e0eae06b5",
+                                    "0x000000000000000000000000000000000000000000000000000000000000dead"
+                                ],
+                                "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+                            }
+                        ],
+                        "status": true,
+                        "rlp": "0xf901a701830503c6b9010000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000010000000000000000000000000000004000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000000000000402000000000008000000000000000000000000000000000000000000400000000000000000000000000000080000000000000000000000000800000000f89df89b94fffffffffffffffffffffffffffffffffffffffef863a0ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3efa0000000000000000000000000895e76ae02c191381f7185dadef7dc9e0eae06b5a0000000000000000000000000000000000000000000000000000000000000deada00000000000000000000000000000000000000000000000000000000000000001"
+                    },
+                    "txbytes": "0xf861800a840102cd30942960f88d463b8ab9b89d67f9b56ece687254569b808025a05979a44e9f4d61eeb93bc51fdd6dfaeb389167239e896719972305fae424c094a02ea6b2145da3457f398689c3a57240d6eba21b917e1f738ffabac2d8fef2d608",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0x895e76ae02c191381f7185dadef7dc9e0eae06b5": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x61deadff",
+                            "storage": {}
+                        },
+                        "0x2960f88d463b8ab9b89d67f9b56ece687254569b": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x6000600060006000600073895e76ae02c191381f7185dadef7dc9e0eae06b55af1600055",
+                            "storage": {
+                                "0x00": "0x01"
+                            }
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce7cdda44",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x000000000000000000000000000000000000dead": {
+                            "nonce": "0x00",
+                            "balance": "0x01",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba": {
+                            "nonce": "0x00",
+                            "balance": "0x0f0b52",
+                            "code": "0x",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xd137ec78f04778fd1ba86c82b97012a31601aaed0dc50047a460747e4fb29609",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "SELFDESTRUCT to an empty beneficiary with balance charges\nACCOUNT_WRITE.\n\nThe destructor has a non-zero balance and targets an empty,\nnon-existent beneficiary, so the net-new ``ACCOUNT_WRITE`` applies:\n``execution = OPCODE_SELFDESTRUCT_BASE + access + ACCOUNT_WRITE``. The\ncreation gas ``GAS_NEW_ACCOUNT`` is charged on the state axis (the\nEIP-8037 suite asserts it); here it is funded from the reservoir and\nthe value transfer to the new beneficiary confirms the path.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip8038_state_access_gas_cost_increase/test_selfdestruct_gas.py#L82",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8038.md",
+            "reference-spec-version": "f83531466a3862853424a81d000727b3043ef2cc"
+        }
+    },
+    "tests/amsterdam/eip8038_state_access_gas_cost_increase/test_selfdestruct_gas.py::test_selfdestruct_new_beneficiary_execution_gas[fork_Amsterdam-state_test-warm]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0x895e76ae02c191381f7185dadef7dc9e0eae06b5": {
+                "nonce": "0x01",
+                "balance": "0x01",
+                "code": "0x61deadff",
+                "storage": {}
+            },
+            "0x2960f88d463b8ab9b89d67f9b56ece687254569b": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x6000600060006000600073895e76ae02c191381f7185dadef7dc9e0eae06b55af1600055",
+                "storage": {}
+            },
+            "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                "nonce": "0x00",
+                "balance": "0x033b2e3c9fd0803ce8000000",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "gasPrice": "0x0a",
+            "gasLimit": [
+                "0x0102cd30"
+            ],
+            "to": "0x2960f88d463b8ab9b89d67f9b56ece687254569b",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                [
+                    {
+                        "address": "0x000000000000000000000000000000000000dead",
+                        "storageKeys": []
+                    }
+                ]
+            ],
+            "sender": "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff",
+            "secretKey": "0x1ad604b3d94e06ec50b27732ec677f3d857c4d588f082f0016317697dd3a2d92"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0xf581f71e8e5cf24dba44c0f9c6bac592c43cd457025886c9072b5f367af5785a",
+                    "logs": "0x9cb4de39ae6eba44ffd194948d2877186a06bdfc9eb7f00b940c10e844ae5a18",
+                    "receipt": {
+                        "transactionHash": "0xddc8b50427a22c0f5214a1336c0e9d3b12ac2e1b4171e30d564394a7dfcd21f7",
+                        "type": "0x01",
+                        "cumulativeGasUsed": "0x050862",
+                        "bloom": "0x00000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000010000000000000000000000000000004000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000000000000402000000000008000000000000000000000000000000000000000000400000000000000000000000000000080000000000000000000000000800000000",
+                        "logs": [
+                            {
+                                "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                                "topics": [
+                                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                                    "0x000000000000000000000000895e76ae02c191381f7185dadef7dc9e0eae06b5",
+                                    "0x000000000000000000000000000000000000000000000000000000000000dead"
+                                ],
+                                "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+                            }
+                        ],
+                        "status": true,
+                        "rlp": "0x01f901a70183050862b9010000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000010000000000000000000000000000004000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000000000000402000000000008000000000000000000000000000000000000000000400000000000000000000000000000080000000000000000000000000800000000f89df89b94fffffffffffffffffffffffffffffffffffffffef863a0ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3efa0000000000000000000000000895e76ae02c191381f7185dadef7dc9e0eae06b5a0000000000000000000000000000000000000000000000000000000000000deada00000000000000000000000000000000000000000000000000000000000000001"
+                    },
+                    "txbytes": "0x01f87a01800a840102cd30942960f88d463b8ab9b89d67f9b56ece687254569b8080d7d694000000000000000000000000000000000000deadc080a00bb80b280d1c533fff28b9831bb53a1b24a3261cee1a71ad2bed123202c22138a00bf4b15a72020bf98fdbb7a0a7ce8e089ac307e5b12c1951555b41501b53d542",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0x895e76ae02c191381f7185dadef7dc9e0eae06b5": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x61deadff",
+                            "storage": {}
+                        },
+                        "0x2960f88d463b8ab9b89d67f9b56ece687254569b": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x6000600060006000600073895e76ae02c191381f7185dadef7dc9e0eae06b55af1600055",
+                            "storage": {
+                                "0x00": "0x01"
+                            }
+                        },
+                        "0xf6c3a9edc1afa0ad5b720e4d42e1437c43d3b3ff": {
+                            "nonce": "0x01",
+                            "balance": "0x033b2e3c9fd0803ce7cdac2c",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x000000000000000000000000000000000000dead": {
+                            "nonce": "0x00",
+                            "balance": "0x01",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba": {
+                            "nonce": "0x00",
+                            "balance": "0x0f1926",
+                            "code": "0x",
+                            "storage": {}
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x53ad540ec0612c55d03c674289d3f6eef0c37a1e3e643b6b158aef9a3779f080",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "SELFDESTRUCT to an empty beneficiary with balance charges\nACCOUNT_WRITE.\n\nThe destructor has a non-zero balance and targets an empty,\nnon-existent beneficiary, so the net-new ``ACCOUNT_WRITE`` applies:\n``execution = OPCODE_SELFDESTRUCT_BASE + access + ACCOUNT_WRITE``. The\ncreation gas ``GAS_NEW_ACCOUNT`` is charged on the state axis (the\nEIP-8037 suite asserts it); here it is funded from the reservoir and\nthe value transfer to the new beneficiary confirms the path.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip8038_state_access_gas_cost_increase/test_selfdestruct_gas.py#L82",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8038.md",
+            "reference-spec-version": "f83531466a3862853424a81d000727b3043ef2cc"
+        }
+    }
+}

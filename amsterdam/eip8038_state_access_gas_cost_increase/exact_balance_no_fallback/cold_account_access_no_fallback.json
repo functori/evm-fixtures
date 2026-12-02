@@ -1,0 +1,132 @@
+{
+    "tests/amsterdam/eip8038_state_access_gas_cost_increase/test_exact_balance_no_fallback.py::test_cold_account_access_no_fallback[fork_Amsterdam-state_test]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00",
+            "slotNumber": "0x00"
+        },
+        "pre": {
+            "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                "storage": {}
+            },
+            "0xbeef16953ef79d10d05b0ae99369259dddf712b4": {
+                "nonce": "0x00",
+                "balance": "0x0249e6",
+                "code": "0x",
+                "storage": {}
+            },
+            "0xcf4362925e55458be66c43b38cfba0dd6d5833f1": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "chainId": "0x01",
+            "nonce": "0x00",
+            "gasPrice": "0x0a",
+            "gasLimit": [
+                "0x3a97"
+            ],
+            "to": "0xcf4362925e55458be66c43b38cfba0dd6d5833f1",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "sender": "0xbeef16953ef79d10d05b0ae99369259dddf712b4",
+            "secretKey": "0x5d9caf044292b06af24e6c960755e873e2d6fb5a5db4e778399663890bb72aeb"
+        },
+        "post": {
+            "Amsterdam": [
+                {
+                    "hash": "0x51ff2e7151a9b056619a0ed6f1382c8944548c1563381a605f417430d4b671f3",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0xf85f800a823a9794cf4362925e55458be66c43b38cfba0dd6d5833f1808025a0279dca9cca7ed3c1d0a9127dbf4448456c0d3dcaad7f265e82831df78c238ccea01c1803e9361e5cb73f9459fdc510152650ff1acda4fa985036ad01178fb489f7",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x4e59b44847b379578588920ca78fbf26c0b4956c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe03601600081602082378035828234f58015156039578182fd5b8082525050506014600cf3",
+                            "storage": {}
+                        },
+                        "0xbeef16953ef79d10d05b0ae99369259dddf712b4": {
+                            "nonce": "0x00",
+                            "balance": "0x0249e6",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0xcf4362925e55458be66c43b38cfba0dd6d5833f1": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.INTRINSIC_GAS_TOO_LOW"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "BPO1": {
+                    "target": "0x0a",
+                    "max": "0x0f",
+                    "baseFeeUpdateFraction": "0x7f5a51"
+                },
+                "BPO2": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                },
+                "Amsterdam": {
+                    "target": "0x0e",
+                    "max": "0x15",
+                    "baseFeeUpdateFraction": "0xb24b3f"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xbe8edd6a21c0a381363ce39a70ca0545c3858d6c1424b57ebd54d092f8d29a01",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Reject a plain call transaction whose ``gas_limit`` is one gas below\nthe Amsterdam intrinsic.\n\nUnder EIP-2780 every non-create, non-self transaction pays one\n``COLD_ACCOUNT_ACCESS`` in its intrinsic for touching the recipient;\nEIP-8038 raises that constant. A client reusing the\nold ``COLD_ACCOUNT_ACCESS`` would compute an intrinsic smaller by the\nper-access delta, and with the sender funded to the wei that fallback\nmust not execute.",
+            "url": "https://github.com/ethereum/execution-specs/blob/tests@v21.0.3/tests/amsterdam/eip8038_state_access_gas_cost_increase/test_exact_balance_no_fallback.py#L210",
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8038.md",
+            "reference-spec-version": "f83531466a3862853424a81d000727b3043ef2cc"
+        }
+    }
+}
